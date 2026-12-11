@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
@@ -10,10 +10,34 @@
     gtag('config', 'G-81D6829LG0');
   </script>
 
-  <!-- Canonical -->
-  <link rel="canonical" href="https://andrewjohngilbert.github.io/soonthesis/" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multimodal Conditioning for Controllable Image and Video Generation – PhD Thesis of Soon Yau Cheong</title>
+  <meta name="description" content="PhD thesis by Soon Yau Cheong (University of Surrey, 2025) on multimodal conditioning for controllable image and video generation, including pose tokens, unified multimodal adapters, sparse camera and pose interpolation for video diffusion transformers, and new evaluation metrics such as People…">
+  <meta name="keywords" content="generative AI, image generation, video generation, diffusion models, transformers, multimodal conditioning, pose control, camera control, virtual try-on, People Count Error, PCE, Soon Yau Cheong">
+  <meta name="author" content="Soon Yau Cheong">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/soonthesis/">
 
-  <!-- Structured data (JSON-LD) -->
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/soonthesis/">
+  <meta property="og:title" content="Multimodal Conditioning for Controllable Image and Video Generation">
+  <meta property="og:description" content="PhD thesis (University of Surrey, 2025) by Soon Yau Cheong on multimodal conditioning for controllable image and video generation, enabling precise pose and camera control and introducing new evaluation metrics for human image quality.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/soonthesis/assets/SoonThesisTeaser.jpg">
+  <meta property="og:image:width" content="1695">
+  <meta property="og:image:height" content="671">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Multimodal Conditioning for Controllable Image and Video Generation">
+  <meta name="twitter:description" content="PhD thesis (University of Surrey, 2025) by Soon Yau Cheong on multimodal conditioning for controllable image and video generation, enabling precise pose and camera control and introducing new evaluation metrics for human image quality.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/soonthesis/assets/SoonThesisTeaser.jpg">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Multimodal Conditioning for Controllable Image and Video Generation">
+  <meta name="citation_author" content="Soon Yau Cheong">
+  <meta name="citation_publication_date" content="2025">
+  <meta name="citation_dissertation_institution" content="University of Surrey">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/soonthesis/assets/SoonYauCheong_Thesis.pdf">
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,7 +58,7 @@
       "name": "University of Surrey"
     },
     "url": "https://andrewjohngilbert.github.io/soonthesis/",
-    "image": "assets/SoonThesisTeaser.jpg",
+    "image": "https://andrewjohngilbert.github.io/soonthesis/assets/SoonThesisTeaser.jpg",
     "description": "PhD thesis by Soon Yau Cheong (University of Surrey, 2025) on multimodal conditioning for controllable image and video generation, introducing pose tokens, unified multimodal adapters, sparse camera and pose interpolation for video diffusion transformers, and new evaluation metrics such as People Count Error (PCE).",
     "keywords": [
       "generative AI",
@@ -55,152 +79,76 @@
   }
   </script>
 
-  <meta charset="utf-8">
-  <meta name="description" content="PhD thesis by Soon Yau Cheong (University of Surrey, 2025) on multimodal conditioning for controllable image and video generation, including pose tokens, unified multimodal adapters, sparse camera and pose interpolation for video diffusion transformers, and new evaluation metrics such as People Count Error (PCE).">
-  <meta property="og:title" content="Multimodal Conditioning for Controllable Image and Video Generation"/>
-  <meta property="og:description" content="PhD thesis (University of Surrey, 2025) by Soon Yau Cheong on multimodal conditioning for controllable image and video generation, enabling precise pose and camera control and introducing new evaluation metrics for human image quality."/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/soonthesis/"/>
-  <meta property="og:image" content="assets/SoonThesisTeaser.jpg" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-  <meta name="twitter:title" content="Multimodal Conditioning for Controllable Image and Video Generation – PhD Thesis of Soon Yau Cheong">
-  <meta name="twitter:description" content="PhD thesis (University of Surrey, 2025) on multimodal conditioning for controllable image and video generation, covering pose tokens, unified adapters, sparse camera control for video diffusion transformers, and People Count Error (PCE).">
-  <meta name="twitter:image" content="assets/SoonThesisTeaser.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <meta name="keywords" content="generative AI, image generation, video generation, diffusion models, transformers, multimodal conditioning, pose control, camera control, virtual try-on, People Count Error, PCE, Soon Yau Cheong">
-  <meta name="author" content="Soon Yau Cheong">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Multimodal Conditioning for Controllable Image and Video Generation – PhD Thesis of Soon Yau Cheong</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
-
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
+<body class="project-page">
 
-<body>
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
 
-<!-- ======================= HERO / HEADER ======================= -->
-<section class="hero">
-  <div class="hero-body">
-    <div class="container is-max-desktop">
-      <div class="columns is-centered">
-        <div class="column has-text-centered">
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Multimodal Conditioning for Controllable Image and Video Generation</h1>
+      <div class="publication-authors">
+        <span class="author-block">Soon Yau Cheong</span>
+      </div>
+      <div class="affiliations">
+        <span>University of Surrey</span>
+      </div>
+      <p class="venue">PhD thesis in Computer Vision / Generative Modelling, 2025</p>
+      <div class="publication-links">
+        <a class="button" href="assets/SoonYauCheong_Thesis.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Thesis</span></a>
+        <a class="button" href="https://www.linkedin.com/in/soonyau/" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-linkedin" aria-hidden="true"></i></span><span>LinkedIn</span></a>
+      </div>
+    </div>
+  </header>
 
-          <h1 class="title is-1 publication-title">
-            Multimodal Conditioning for Controllable Image and Video Generation
-          </h1>
-
-          <div class="is-size-5 publication-authors">
-            <span class="author-block">
-              Soon Yau Cheong
-            </span>
-          </div>
-
-          <div class="is-size-6 publication-authors">
-            <span class="author-block">
-              PhD in Computer Vision / Generative Modelling, University of Surrey, UK<br>
-              2025
-            </span>
-          </div>
-
-          <div class="column has-text-centered">
-            <div class="publication-links">
-
-              <!-- Thesis PDF -->
-              <span class="link-block">
-                <!-- TODO: confirm final PDF filename/path -->
-                <a href="assets/SoonYauCheong_Thesis.pdf" target="_blank"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Thesis PDF</span>
-                </a>
-              </span>
-
-              <!--  personal / LinkedIn link – update if you have a URL -->
-              
-              <span class="link-block">
-                <a href="https://www.linkedin.com/in/soonyau/" target="_blank"
-                   class="external-link button is-normal is-rounded is-light">
-                  <span class="icon"><i class="fab fa-linkedin"></i></span>
-                  <span>Profile</span>
-                </a>
-              </span>
-              
-
-            </div>
-
-            <!-- Share buttons -->
-            <div class="columns is-centered" style="margin-top:0.75rem;">
-              <div class="column is-narrow">
-                <div class="buttons are-small is-centered">
-                  <a href="https://twitter.com/intent/tweet?url=https://andrewjohngilbert.github.io/soonthesis/&text=Multimodal Conditioning for Controllable Image and Video Generation – PhD Thesis of Soon Yau Cheong"
-                     target="_blank" class="button is-info is-light">
-                    <span class="icon"><i class="fab fa-twitter"></i></span><span>Tweet</span>
-                  </a>
-                  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://andrewjohngilbert.github.io/soonthesis/"
-                     target="_blank" class="button is-link is-light">
-                    <span class="icon"><i class="fab fa-linkedin"></i></span><span>Share</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- TL;DR -->
-            <div class="content" style="margin-top:1rem;">
-              <div class="box" style="text-align:left;">
-                <p style="margin-bottom:0.5rem;">
+  <section class="section is-tight">
+    <div class="container">
+      <div class="summary-box">
+        <p>
                   <strong>TL;DR:</strong>
                   This PhD develops multimodal conditioning methods that give users precise, flexible control over image and video generation:
                 </p>
-                <ul style="margin-top:0;">
+                <ul>
                   <li>Introduces <strong>pose tokens</strong> that compress 2D and 3D human pose into compact conditioning tokens for transformers and diffusion models.</li>
                   <li>Proposes a <strong>unified adapter</strong> that fuses structural and visual conditioning, avoiding mode conflict in cascaded control adapters.</li>
                   <li>Restores and enhances <strong>camera and human pose control</strong> in video diffusion transformers using sparse keyframe conditioning and motion guidance.</li>
                   <li>Defines new evaluation metrics such as <strong>People Count Error (PCE)</strong> for assessing human image quality in generative models.</li>
                 </ul>
-              </div>
-            </div>
-
-          </div><!-- column -->
-        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ======================= TEASER IMAGE ======================= -->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
       <figure class="image">
         <img src="assets/SoonThesisTeaser.jpg"
-             alt="High-resolution virtual try-on with real-world background. Top: reference fashion images for visual conditioning. Bottom: virtual try-on results.">
+             alt="High-resolution virtual try-on with real-world background. Top: reference fashion images for visual conditioning. Bottom: virtual try-on results." width="1695" height="671">
       </figure>
-      <h2 class="subtitle has-text-centered" style="margin-top:1rem;">
-        High-resolution virtual try-on with real-world background. <strong>Top:</strong> reference fashion images used for visual conditioning. <strong>Bottom:</strong> virtual try-on results generated by the proposed multimodal conditioning framework.
-      </h2>
+      <p class="figure-caption">High-resolution virtual try-on with real-world background. <strong>Top:</strong> reference fashion images used for visual conditioning. <strong>Bottom:</strong> virtual try-on results generated by the proposed multimodal conditioning framework.</p>
     </div>
   </div>
-</section>
+  </section>
 
-<!-- ======================= ABSTRACT ======================= -->
-<section class="section hero is-light" id="abstract">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
@@ -227,11 +175,10 @@
       </div>
     </div>
   </div>
-</section>
+  </section>
 
-<!-- ======================= PUBLICATIONS LINKED TO THIS THESIS ======================= -->
-<section class="section hero is-light" id="publications">
-  <div class="container is-max-desktop">
+  <section class="section" id="publications">
+    <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Publications Linked to This Thesis</h2>
@@ -239,7 +186,6 @@
           <p>
             The main chapters of this thesis are closely related to the following peer-reviewed publications:
           </p>
-
           <ol>
             <li>
               <strong>UPGPT: Universal Diffusion Model for Person Image Generation, Editing and Pose Transfer</strong><br>
@@ -247,14 +193,12 @@
               <em>ICCV Workshop on Computer Vision for the Metaverse (ICCVWS’23)</em>, 2023.<br>
               <a href="https://github.com/soon-yau/upgpt" target="_blank">Code &amp; project page</a>
             </li>
-
             <li>
               <strong>ViscoNet: Bridging and Harmonizing Visual and Textual Conditioning for ControlNet</strong><br>
               Soon Cheong, Armin Mustafa, Andrew Gilbert.<br>
               <em>European Conference on Computer Vision (ECCV) 2024 – FashionAI: Exploring the Intersection of Fashion and Artificial Intelligence for Reshaping the Industry</em>, 2024.<br>
               <a href="https://soon-yau.github.io/visconet/" target="_blank">Project page</a>
             </li>
-
             <li>
               <strong>Boosting Camera Motion Control for Video Diffusion Transformers</strong><br>
               Soon Yau Cheong, Duygu Ceylan, Armin Mustafa, Andrew Gilbert, Chun-Hao Paul Huang.<br>
@@ -262,7 +206,6 @@
               <a href="https://soon-yau.github.io/CameraMotionGuidance/" target="_blank">Project page</a>
             </li>
           </ol>
-
           <p>
             These works are integrated and extended within the thesis, which presents a unified perspective on multimodal conditioning for controllable image and video generation.
           </p>
@@ -270,14 +213,14 @@
       </div>
     </div>
   </div>
-</section>
+  </section>
 
-<!-- ======================= BIBTEX ======================= -->
-<section class="section" id="BibTeX">
-  <div class="container is-max-desktop content">
-    <h2 class="title">BibTeX</h2>
-    <button class="button is-small is-info" onclick="copyBibtex()">Copy BibTeX</button>
-    <pre id="bibtex-entry"><code>@phdthesis{Cheong2025Thesis,
+  <section class="section is-band" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@phdthesis{Cheong2025Thesis,
   author    = {Soon Yau Cheong},
   title     = {Multimodal Conditioning for Controllable Image and Video Generation},
   school    = {University of Surrey},
@@ -285,37 +228,20 @@
   address   = {Guildford, United Kingdom},
   note      = {PhD thesis on pose tokens, unified multimodal adapters, sparse camera and pose control for diffusion transformers, and People Count Error (PCE) for evaluating human image generation}
 }</code></pre>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-          <p>
-            <strong>Multimodal Conditioning for Controllable Image and Video Generation</strong><br>
-            PhD thesis by Soon Yau Cheong, University of Surrey, 2025.<br>
-            <br>
-            This page was built using the
-            <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>
-            adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            <br>
-            Licensed under <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">
-              CC BY-SA 4.0</a>.
-          </p>
-        </div>
       </div>
     </div>
-  </div>
-</footer>
+  </section>
+  </main>
 
-<script>
-  function copyBibtex() {
-    var bib = document.getElementById('bibtex-entry').innerText;
-    navigator.clipboard.writeText(bib);
-  }
-</script>
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fsoonthesis%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fsoonthesis%2F&amp;text=Multimodal%20Conditioning%20for%20Controllable%20Image%20and%20Video%20Generation" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
 </body>
 </html>
